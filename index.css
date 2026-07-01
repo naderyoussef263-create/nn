@@ -1,0 +1,81 @@
+
+body{
+  background-color:  #4C4C4D;
+}
+
+h1{
+    text-align: center;
+    color: #E6B894;
+  font-family:cursive ;  
+} 
+
+.box h2{
+    text-align: center;
+    color: #E6B894;
+    font-family: cursive;
+}
+.box button{
+padding: 15px;
+border-radius: 20px 15px 10px 15px;
+background-color: #E6B894;
+color: #4C4C4D;
+border:none;
+margin: 10px;
+}
+.box button:hover{
+transform: rotate(360deg);
+transition: 3s;
+background-color: #acacfe43;
+color: white;
+}
+.box img:hover{
+border: #E6B894 solid 7px;
+}
+
+
+@media screen and (max-width:600px){
+    
+body{
+  background-color: #4C4C4D;
+}
+
+h1{
+    text-align: center;
+    color: #E6B894;
+  font-family:cursive ;  
+}
+
+.box h2{
+    text-align: center;
+    color: #E6B894;
+    font-family: cursive;
+ }
+
+  .box button{
+padding: 15px;
+border-radius: 20px 15px 10px 15px;
+background-color: #E6B894;
+color: #4C4C4D;
+border:none;
+margin: 10px;
+}  
+.box button:hover{
+transform: rotate(360deg);
+transition: 3s;
+background-color: #acacfe43;
+color: white;
+} 
+}  
+.boxes{
+  display: flex;
+  justify-content: space-evenly;
+  text-align: center;
+} 
+
+
+
+
+
+
+
+
